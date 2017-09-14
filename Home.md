@@ -16,5 +16,5 @@ I created simple utility which will take multiple paths and search on those path
 * Total size occupied by duplicate files
 
 ## Screen shots of utility
- 
+ ![Main Screen](https://github.com/jitendrashri15/duplicate-file-finder/Images/MainWindow.png)
  
