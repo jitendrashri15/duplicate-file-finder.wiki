@@ -18,3 +18,5 @@ I created simple utility which will take multiple paths and search on those path
 ## Screen shots of utility
 ### Main Screen
  [[https://github.com/jitendrashri15/duplicate-file-finder/blob/master/Images/MainWindow.png|Main Screen]]
+### Preview Screen
+ [[https://github.com/jitendrashri15/duplicate-file-finder/blob/master/Images/PreviewWindow1.png|Preview Screen]]
