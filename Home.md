@@ -1,4 +1,4 @@
-Welcome to the duplicate-file-finder wiki!
+# Welcome to the duplicate-file-finder wiki!
 
 ## Story Behind
 I had a hard disk and many duplicate photos were scattered on the hard disk. I thought that instead of traversing 1 TB hard disk and finding duplicate photos, I should use utility to do the job. I searched on net and tried many apps but they were either not finding duplicate or finding related images. They were not allowing which image I want to keep/delete. This was not my intention.
@@ -16,5 +16,7 @@ I created simple utility which will take multiple paths and search on those path
 * Total size occupied by duplicate files
 
 ## Screen shots of utility
- ![[Main Screen|duplicate-file-finder/Images/MainWindow.png]]
- 
+### Main Screen
+ [[https://github.com/jitendrashri15/duplicate-file-finder/blob/master/Images/MainWindow.png|Main Screen]]
+### Preview Screen
+ [[https://github.com/jitendrashri15/duplicate-file-finder/blob/master/Images/PreviewWindow.png|Preview Screen]]
